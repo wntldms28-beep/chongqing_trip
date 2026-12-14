@@ -1,5 +1,5 @@
 // Change version when publishing a new app build.
-const VERSION = 'v4.1';
+const VERSION = 'v4.2';
 const PREFIX = 'cq-pwa-' + new URL(self.registration.scope).pathname + '-';
 const CACHE = PREFIX + VERSION;
 const url = p => new URL(p, self.registration.scope).href;
